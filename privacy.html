@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy · FRAMEWORK HQ</title><meta name="description" content="FRAMEWORK HQ is a private desktop application for producing short-form videos and reviewing the operator's own TikTok account performance.">
+<link rel="stylesheet" href="style.css"></head>
+<body><header><div class="wrap"><a class="brand" href="index.html">FRAMEWORK&nbsp;HQ</a><nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="data-deletion.html">Data deletion</a><a href="contact.html">Contact</a></nav></div></header>
+<main class="wrap"><h1>Privacy Policy</h1><p class="muted">Effective 18 December 2026</p>
+<p>This policy describes what the FRAMEWORK HQ desktop application (“the app”) does with data. The app is a personal tool used by a single operator on their own Windows computer. There is no FRAMEWORK HQ server, website account, or cloud database; this website only hosts these documents and collects nothing.</p>
+<h2>1. Data the app accesses</h2>
+<table><tr><th>Source</th><th>Data</th><th>Purpose</th></tr>
+<tr><td>TikTok (Login Kit, scopes <code>user.info.basic</code>, <code>user.info.profile</code>, <code>user.info.stats</code>, <code>video.list</code>)</td><td>The operator's display name, avatar, username, bio, verification status, follower/following/like/video counts, and the operator's public videos with their titles, dates and public counts.</td><td>Show the operator their own account performance and prepare posting recommendations.</td></tr>
+<tr><td>Microsoft (Outlook, delegated <code>Mail.Send</code>, <code>Mail.ReadWrite</code>, <code>offline_access</code>)</td><td>Permission to send email as the operator and to create a draft so large attachments can be uploaded.</td><td>Deliver finished videos and reports to the operator's own mailbox. The app does not read existing mail.</td></tr>
+<tr><td>Files the operator provides</td><td>Video footage, music, references and CSV exports placed in the app's folders.</td><td>Video production and account analysis.</td></tr></table>
+<h2>2. Where data is stored</h2>
+<ul><li>All data stays on the operator's computer, in the app's local database and folders.</li>
+<li>Access and refresh tokens and app secrets are stored in Windows Credential Manager on that computer. They are not written to logs, files, or AI prompts.</li></ul>
+<h2>3. Sharing</h2>
+<ul><li>No data is sold, rented, or shared with advertisers or data brokers.</li>
+<li>Data is sent only to the services needed for the feature the operator uses: TikTok (to read the operator's own data), Microsoft (to send the operator's email), and Anthropic's Claude Code under the operator's own subscription when the operator asks the app's AI assistant to work on something. In that last case, the text of the request and any account figures the assistant is asked to analyse are processed by Anthropic under the operator's own agreement with Anthropic.</li></ul>
+<h2>4. Retention</h2>
+<p>Data is kept on the operator's computer until the operator deletes it. Disconnecting TikTok or Outlook in the app deletes the stored tokens immediately (and, for TikTok, revokes the access token at TikTok). See <a href="data-deletion.html">Data deletion</a>.</p>
+<h2>5. Other people</h2>
+<p>The app only accesses the account of the person who authorizes it. It does not collect data about other TikTok users or email recipients beyond the operator's own configured recipient address.</p>
+<h2>6. Children</h2><p>The app is not directed at children and is used only by its adult operator.</p>
+<h2>7. Changes</h2><p>Changes to this policy are published on this page with a new effective date.</p>
+<h2>8. Contact</h2><p><a href="mailto:nulltiktok@proton.me">nulltiktok@proton.me</a></p></main>
+<footer><div class="wrap">FRAMEWORK HQ · personal software project · <a href="mailto:nulltiktok@proton.me">nulltiktok@proton.me</a></div></footer></body></html>
